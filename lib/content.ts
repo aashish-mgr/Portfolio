@@ -40,7 +40,7 @@ export const projects: Project[] = [
     description:
       "A finance management system that allows users to track their income, expenses, and savings. It provides features such as budget planning, financial goal setting, and visual reports to help users manage their finances effectively.",
     tags: ["PostgreSQL", "Express", "React"],
-    live: "",
+    live: "https://fmsnp.vercel.app/",
     github: "https://github.com/aashish-mgr/FMS-backend",
     accent: "gold",
     image: "/fms.png",
