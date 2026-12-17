@@ -73,8 +73,8 @@ export const projects: Project[] = [
     description:
       "A real-time chat application that allows users to communicate instantly. It features user authentication, private and group chats, and message notifications.",
     tags: ["Nextjs", "Node.js", "Express", "Socket.io"],
-    live: "",
-    github: "",
+    live: "https://chatnp.vercel.app/",
+    github: "https://github.com/aashish-mgr/ChatApp-backend",
     accent: "teal",
     image: "/chatapp.png",
   }
